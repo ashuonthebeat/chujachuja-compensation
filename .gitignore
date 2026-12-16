@@ -1,0 +1,28 @@
+# Local system and editor files
+.DS_Store
+._*
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+~$*
+*~
+*.tmp
+
+# Local extraction, rendering and cache directories
+/tmp/
+/output/
+previews/
+.cache/
+__pycache__/
+.venv/
+.ipynb_checkpoints/
+*.pyc
+*.synctex.gz
+*.aux
+*.fdb_latexmk
+*.fls
+
+# Local configuration
+.env
+.env.*
