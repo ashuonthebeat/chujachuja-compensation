@@ -16,7 +16,7 @@ Up to **three A4 sheets, six sides total**. A calculator without communication c
 
 **21 PDFs indexed** · 13 lecture decks, 2 supplements, E12, the topic sheet, 3 practice exams and 1 problem pack. **48 formula entries** across 13 chapters, including 17 proposed for the six sides.
 
-Handwritten notes are in progress. No chapter completion, confidence, timed attempts or independent results have been reported. No mistakes or retries recorded.
+**[L7 · Wire models and power](exam-preparation/revision-tracker.md#chapter-progress) is in progress.** Handwritten notes are in progress. No chapter completion, confidence, timed attempts or independent results have been reported. No mistakes or retries recorded.
 
 ## Lectures and exercises
 

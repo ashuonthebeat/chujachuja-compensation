@@ -2,7 +2,7 @@
 
 [Dashboard](../README.md) · [Mistakes](mistakes.md) · [Retries](retry.md) · [Sheet plan](cheat-sheet.md)
 
-The student is writing chapter notes. No individual chapter has a confirmed status yet. A dash means unknown. Never turn a missing upload into a claim that a chapter has not been studied.
+The student is writing chapter notes. A dash means unknown. Never turn a missing upload into a claim that a chapter has not been studied.
 
 ## Chapter progress
 
@@ -16,7 +16,7 @@ Formula counts and proposed sides reflect repository work. Personal study fields
 | [L4](../lectures/04-cmos-gates-and-sizing/practice.md) · CMOS gates and sizing | — | — | — | [2 indexed](../lectures/04-cmos-gates-and-sizing/formulas.md) | — | — |
 | [L5](../lectures/05-cmos-gate-timing-analysis/practice.md) · CMOS gate timing analysis | — | — | — | [5 indexed](../lectures/05-cmos-gate-timing-analysis/formulas.md) | — | — |
 | [L6](../lectures/06-standard-cells-and-parasitics/practice.md) · Standard cells and parasitics | — | — | — | [2 indexed](../lectures/06-standard-cells-and-parasitics/formulas.md) | — | — |
-| [L7](../lectures/07-wire-models-and-power/practice.md) · Wire models and power | — | — | — | [5 indexed](../lectures/07-wire-models-and-power/formulas.md) | — | — |
+| [L7](../lectures/07-wire-models-and-power/practice.md) · Wire models and power | In progress | — | — | [5 indexed](../lectures/07-wire-models-and-power/formulas.md) | — | — |
 | [L8](../lectures/08-sequential-circuits/practice.md) · Sequential circuits | — | — | — | [5 indexed](../lectures/08-sequential-circuits/formulas.md) | — | — |
 | [L9](../lectures/09-alternative-logic-styles/practice.md) · Alternative logic styles | — | — | — | [3 indexed](../lectures/09-alternative-logic-styles/formulas.md) | — | — |
 | [L10](../lectures/10-adders-and-other-logic-circuits/practice.md) · Adders and other logic circuits | — | — | — | [3 indexed](../lectures/10-adders-and-other-logic-circuits/formulas.md) | — | — |
@@ -34,7 +34,7 @@ Formula counts and proposed sides reflect repository work. Personal study fields
 | [L4](../lectures/04-cmos-gates-and-sizing/practice.md) | — | — | — | [Side 2](cheat-sheet.md#side-2) proposed | — | — |
 | [L5](../lectures/05-cmos-gate-timing-analysis/practice.md) | — | — | — | [Side 3](cheat-sheet.md#side-3) proposed | — | — |
 | [L6](../lectures/06-standard-cells-and-parasitics/practice.md) | — | — | — | [Side 2](cheat-sheet.md#side-2) proposed | — | — |
-| [L7](../lectures/07-wire-models-and-power/practice.md) | — | — | — | [Side 4](cheat-sheet.md#side-4) proposed | — | — |
+| [L7](../lectures/07-wire-models-and-power/practice.md) | — | — | — | [Side 4](cheat-sheet.md#side-4) proposed | — | 16 Dec 2026 · Asked about dielectric thickness on [slide 449](../lectures/07-wire-models-and-power/slides/07-wire-models-and-power.pdf#page=3). |
 | [L8](../lectures/08-sequential-circuits/practice.md) | — | — | — | [Side 5](cheat-sheet.md#side-5) proposed | — | — |
 | [L9](../lectures/09-alternative-logic-styles/practice.md) | — | — | — | [Side 2](cheat-sheet.md#side-2) proposed | — | — |
 | [L10](../lectures/10-adders-and-other-logic-circuits/practice.md) | — | — | — | [Side 5](cheat-sheet.md#side-5) proposed | — | — |
