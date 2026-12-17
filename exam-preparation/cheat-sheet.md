@@ -54,6 +54,16 @@ All papers ask for an Elmore estimate and a changed path model. Use this side fi
 
 Every Q1 ends with lab items. E12 interview slides 92–107 give useful prompts while the earlier session handouts are missing.
 
+### Useful maths
+
+**Arithmetic series** · For $N$ terms with constant spacing, the sum is $N(a_1+a_N)/2$.
+
+$$
+\sum_{k=1}^{N} k = 1+2+\cdots+N = \frac{N(N+1)}{2}
+$$
+
+Use for [equal RC segments on L7 slide 473](../lectures/07-wire-models-and-power/slides/07-wire-models-and-power.pdf#page=15) or a [stack with equal node capacitances](../lectures/06-standard-cells-and-parasitics/formulas.md#f02).
+
 ## Side 5
 
 **Sheet 3 front · Sequential timing and arithmetic paths**

@@ -52,6 +52,8 @@ For a step through source resistance $R_s$ (Ω), use total wire resistance $R_w=
 
 No far-end load in this expression. A terminal load $C_L$ (F) adds $(R_s+R_w)C_L$ to $\tau_D$. Only the wire self-delay grows quadratically at fixed cross-section and material.
 
+For $N$ equal segments with each capacitor at its segment’s far end, the [arithmetic series](../../exam-preparation/cheat-sheet.md#useful-maths) gives the wire contribution $\frac{R_w C_w}{N^2}\sum_{k=1}^{N}k=R_w C_w\frac{N+1}{2N}\to R_w C_w/2$ as $N\to\infty$.
+
 [L7 473](slides/07-wire-models-and-power.pdf#page=15) · [L7 475](slides/07-wire-models-and-power.pdf#page=16) · pack P10 contrasts a lumped wire
 
 ## F05

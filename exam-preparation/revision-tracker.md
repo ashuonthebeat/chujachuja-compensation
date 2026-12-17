@@ -34,7 +34,7 @@ Formula counts and proposed sides reflect repository work. Personal study fields
 | [L4](../lectures/04-cmos-gates-and-sizing/practice.md) | — | — | — | [Side 2](cheat-sheet.md#side-2) proposed | — | — |
 | [L5](../lectures/05-cmos-gate-timing-analysis/practice.md) | — | — | — | [Side 3](cheat-sheet.md#side-3) proposed | — | — |
 | [L6](../lectures/06-standard-cells-and-parasitics/practice.md) | — | — | — | [Side 2](cheat-sheet.md#side-2) proposed | — | — |
-| [L7](../lectures/07-wire-models-and-power/practice.md) | — | — | — | [Side 4](cheat-sheet.md#side-4) proposed | — | 16 Dec 2026 · Asked about dielectric thickness on [slide 449](../lectures/07-wire-models-and-power/slides/07-wire-models-and-power.pdf#page=3). |
+| [L7](../lectures/07-wire-models-and-power/practice.md) | — | — | — | [Side 4](cheat-sheet.md#side-4) proposed · [Arithmetic series](cheat-sheet.md#useful-maths) requested | — | 17 Dec 2026 · Reviewed the [slide 473 derivation](../lectures/07-wire-models-and-power/slides/07-wire-models-and-power.pdf#page=15) with help. 16 Dec 2026 · Asked about dielectric thickness on [slide 449](../lectures/07-wire-models-and-power/slides/07-wire-models-and-power.pdf#page=3). |
 | [L8](../lectures/08-sequential-circuits/practice.md) | — | — | — | [Side 5](cheat-sheet.md#side-5) proposed | — | — |
 | [L9](../lectures/09-alternative-logic-styles/practice.md) | — | — | — | [Side 2](cheat-sheet.md#side-2) proposed | — | — |
 | [L10](../lectures/10-adders-and-other-logic-circuits/practice.md) | — | — | — | [Side 5](cheat-sheet.md#side-5) proposed | — | — |
